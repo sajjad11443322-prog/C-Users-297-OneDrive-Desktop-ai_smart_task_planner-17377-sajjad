@@ -1,0 +1,14 @@
+AI SMART TASK PLANNER - TEST RESULTS
+
+Original project unit test suite:
+  Command: python -m pytest -q
+  Result: 120 passed, 7 skipped, 52 subtests passed.
+
+The seven skipped tests are the Flask web-application tests in tests/test_webapp.py.
+Flask was not installed in the build environment and package installation could not
+reach the package index. The project includes requirements.txt and startup scripts
+that install Flask on the student's computer. After installation, run:
+  python -m pytest -q
+
+Do not interpret skipped Flask tests as passed. Run the full suite locally after
+installing requirements.txt.
